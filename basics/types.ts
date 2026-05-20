@@ -37,6 +37,17 @@ let user: {
 
 let val: {} = "It takes any non-null and undefined value."
 
+type Role = 'admin' | 'user' | 'guest' | 'reader';
+
+type User = {
+    name: string,
+    age: number,
+    hobbies: string[],
+    role: Role
+}
+
+let userRole: Role = 'admin';
+
 console.log(userName);
 console.log(zip);
 console.log(isActive);
